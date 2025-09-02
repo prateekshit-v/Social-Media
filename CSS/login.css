@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+}
+.typewriter:hover {
+  transition: all 0.5s ease;
+  transform: rotateY(360deg);
+  display: inline-block;
+}
+.login {
+  display: flex;
+  justify-content: center;
+  margin-top: 10vw;
+}
+.login__image img {
+  width: 30vw;
+  height: 25vw;
+  max-width: 100%;
+}
+
+@media only screen and (max-width: 875px) {
+  .login__image {
+    visibility: collapse;
+  }
+}
+
+.login__container {
+  text-align: center;
+  margin-left: 2vw;
+}
+.login__container *:not(:first-child) {
+  margin-top: 1vw;
+}
+
+@media only screen and (max-width: 875px) {
+  .login__container {
+    margin-left: 0;
+  }
+}
+
+.login__form {
+  display: grid;
+  justify-content: center;
+}
+.input__form {
+  padding: 1vw;
+  border-radius: 0.5vw;
+  width: 15vw;
+}
+.loginButton {
+  width: 17.2vw;
+  cursor: pointer;
+  font: large bold;
+}
+.loginButton:hover {
+  transform: rotate(5deg);
+  display: inline-block;
+}
+.orhr {
+  display: flex;
+}
+.orhr .left {
+  margin: auto;
+  margin-right: 1em;
+}
+.orhr .right {
+  margin: auto;
+  margin-left: 1em;
+}
+.sign__Up a:link {
+  text-decoration: none;
+  color: darkcyan;
+  font-style: italic;
+}
+.sign__Up a:hover {
+  text-decoration: overline;
+  color: darkblue;
+  font-style: italic;
+  transform: rotate(5deg);
+  display: inline-block;
+}
